@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>UI</title>
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+    background:#ff1e1e;
+    font-family:Arial,sans-serif;
+}
+
+.card{
+    background:#1e1e1e;
+    width:420px;
+    height:200px;
+    margin-bottom:100px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+}
+
+input{
+    font-size:24px;
+    text-align:center;
+    padding:10px;
+}
+
+button{
+    background:#ff3b3b;
+    color:white;
+    border:none;
+    padding:15px 40px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <input type="text" id="code">
+    <button onclick="check()">CONFIRM</button>
+</div>
+
+<script>
+function check(){
+    if(document.getElementById("code").value === "200111"){
+        if(confirm("Are you Sure?")){
+            alert("Code korrekt!");
+        }
+    }
+}
+</script>
+
+</body>
+</html>
